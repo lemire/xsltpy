@@ -1,0 +1,19 @@
+<book>
+        <bookinfo>
+        <title>Notre documentation</title>
+        <author>
+        <firstname>Alexis</firstname>
+        <surname>Letrotteur</surname>
+        </author>
+        <copyright><year>2004</year><holder>Bell
+        Canada</holder></copyright>
+        </bookinfo>
+        <chapter>
+        <title>Premier chapitre</title>
+        <section>
+        <title>Première section du premier chapitre</title>
+        <para>Mettre ici le premier paragraphe de la première
+        section.</para>
+        </section>
+        </chapter>
+</book>
